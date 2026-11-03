@@ -54,6 +54,36 @@ string_is_not_empty (GBinding     *binding,
   return TRUE;
 }
 
+static char **
+drop_accel_aliases (char **action_accels)
+{
+  GStrvBuilder *accels_builder = g_strv_builder_new ();
+
+  for (gsize i = 0; action_accels[i] != NULL; i++) {
+    GdkModifierType modifier = 0;
+    guint key = 0;
+    gsize j = 0;
+
+    if (gtk_accelerator_parse (action_accels[i], &key, &modifier)) {
+
+      for (j = 0; j < i; j++) {
+        GdkModifierType m = 0;
+        guint k = 0;
+
+        if (gtk_accelerator_parse (action_accels[j], &k, &m)) {
+          if (modifier == m && gdk_keyval_is_alias(key, k))
+            break;
+        }
+      }
+    }
+
+    if (i == j)
+      g_strv_builder_add (accels_builder, action_accels[i]);
+  }
+
+  return g_strv_builder_unref_to_strv (accels_builder);
+}
+
 static void
 update_accel (AdwShortcutRow *self)
 {
@@ -76,11 +106,11 @@ update_accel (AdwShortcutRow *self)
 
       if (GTK_IS_APPLICATION (app)) {
         char **action_accels = gtk_application_get_accels_for_action (app, action_name);
-        char *new_action_accels = g_strjoinv (" ", action_accels);
+        char **filtered_accels = drop_accel_aliases (action_accels);
 
-        g_free (action_accel);
-        action_accel = new_action_accels;
+        action_accel = g_strjoinv (" ", filtered_accels);
 
+        g_strfreev (filtered_accels);
         g_strfreev (action_accels);
       }
     }
