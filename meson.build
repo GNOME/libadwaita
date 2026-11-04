@@ -34,7 +34,7 @@ libversion = '0.11.0'
 soversion = 0
 
 glib_min_version = '>= 2.89.3'
-gtk_min_version = '>= 4.23.1'
+gtk_min_version = '>= 4.25.0'
 
 glib_dep = dependency('glib-2.0', version: glib_min_version)
 gio_dep = dependency('gio-2.0', version: glib_min_version)

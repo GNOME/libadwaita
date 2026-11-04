@@ -10,8 +10,8 @@
 
 G_BEGIN_DECLS
 
-#if !GTK_CHECK_VERSION(4, 23, 1)
-# error "libadwaita requires gtk4 >= 4.23.1"
+#if !GTK_CHECK_VERSION(4, 25, 0)
+# error "libadwaita requires gtk4 >= 4.25.0"
 #endif
 
 #if !GLIB_CHECK_VERSION(2, 84, 0)
