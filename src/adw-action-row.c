@@ -455,7 +455,7 @@ adw_action_row_class_init (AdwActionRowClass *klass)
   /**
    * AdwActionRow:body:
    *
-   * Thebody widget of the row.
+   * The body widget of the row.
    *
    * <picture>
    *   <source srcset="action-row-body-dark.png" media="(prefers-color-scheme: dark)">
