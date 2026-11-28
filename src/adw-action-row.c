@@ -461,6 +461,8 @@ adw_action_row_class_init (AdwActionRowClass *klass)
    *   <source srcset="action-row-body-dark.png" media="(prefers-color-scheme: dark)">
    *   <img src="action-row-body.png" alt="action-row-body">
    * </picture>
+   *
+   * Since: 1.11
    */
   props[PROP_BODY] =
     g_param_spec_object ("body", NULL, NULL,
@@ -966,6 +968,8 @@ adw_action_row_set_subtitle_selectable (AdwActionRow *self,
  * Gets the body widget of @self.
  *
  * Returns: (nullable) (transfer none): the body widget of @self
+ *
+ * Since: 1.11
  */
 GtkWidget *
 adw_action_row_get_body (AdwActionRow *self)
@@ -988,6 +992,8 @@ adw_action_row_get_body (AdwActionRow *self)
  *   <source srcset="action-row-body-dark.png" media="(prefers-color-scheme: dark)">
  *   <img src="action-row-body.png" alt="action-row-body">
  * </picture>
+ *
+ * Since: 1.11
  */
 void
 adw_action_row_set_body (AdwActionRow *self,
