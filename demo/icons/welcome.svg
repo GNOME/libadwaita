@@ -16,6 +16,6 @@
       </cc:Work>
     </rdf:RDF>
   </metadata>
-  <path id="libadwaita" fill="none" stroke="rgb(0,0,0)" gpa:stroke="foreground" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" stroke-dashoffset="22.5589" d="M 9 7 L 9 1 L 15 1 Z M 14 7 L 9 7 L 14 12 Z M 9 7 L 1 7 L 9 15 Z" class="transparent-fill foreground-stroke" gpa:states="outline" gpa:stroke-minwidth="25%" gpa:stroke-maxwidth="150%" >
+  <path id="libadwaita" fill="none" stroke="rgb(0,0,0)" gpa:stroke="foreground" stroke-opacity="1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="4" stroke-dashoffset="22.5589" d="M 9 7 L 9 1 L 15 1 Z M 14 7 L 9 7 L 14 12 Z M 9 7 L 1 7 L 9 15 Z" gpa:states="outline" gpa:stroke-minwidth="25%" gpa:stroke-maxwidth="150%" >
     </path>
 </svg>

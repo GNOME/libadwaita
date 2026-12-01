@@ -69,7 +69,7 @@
      d="M 4.0260655,12.0663 2.4087655,13 M 4.0260655,3.93375 2.4087655,3 m 1.579,5 h -2.9188 m 5.9188,-7 v 14 l 4.0000005,-4 h 2 c 1.104569,0 2,-0.895431 2,-2 V 7 c 0,-1.1045695 -0.895431,-2 -2,-2 H 9.9877655 Z"
      gpa:stroke-minwidth="25%"
      gpa:stroke-maxwidth="150%"
-     class="transparent-fill foreground-stroke"
+    
      gpa:stroke="foreground"
      sodipodi:nodetypes="cccccccccsssscc" />
 </svg>
