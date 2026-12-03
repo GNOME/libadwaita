@@ -84,7 +84,7 @@
  *               <property name="content">
  *                 <!-- put your content here -->
  *               </property>
- *             <object>
+ *             </object>
  *           </property>
  *         </object>
  *       </property>
