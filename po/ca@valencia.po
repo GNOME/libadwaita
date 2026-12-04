@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: libadwaita libadwaita-1-10\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libadwaita/issues\n"
 "POT-Creation-Date: 2026-10-20 10:52+0000\n"
-"PO-Revision-Date: 2026-11-30 14:58+0000\n"
+"PO-Revision-Date: 2026-12-03 18:33+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan (Valencian) <Catalan>\n"
 "Language: ca@valencia\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Minairó 1.16.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #. Translators: license name, shown in the legal section in about dialog
 #: src/adw-about-dialog.c:219 src/adw-about-window.c:210
@@ -136,8 +136,8 @@ msgid ""
 "This application comes with absolutely no warranty. See the <a "
 "href=\"%s\">%s</a> for details."
 msgstr ""
-"Aquesta aplicació no té absolutament cap garantia. Vegeu la <a href=\"%s\">"
-"%s</a> per a més detalls."
+"Esta aplicació no té absolutament cap garantia. Vegeu la <a href=\"%s\">%s</"
+"a> per a més detalls."
 
 #. Translators: Shown in the legal page when there are multiple sections, in
 #. that case this is the title of the first section, while subsequent titles
@@ -147,7 +147,7 @@ msgstr ""
 #. Dependency 2: Copyright, license.
 #: src/adw-about-dialog.c:732 src/adw-about-window.c:722
 msgid "This Application"
-msgstr "Aquesta aplicació"
+msgstr "Esta aplicació"
 
 #. Translators: title on the "What's new" page. The variable is the
 #. specified version: e.g. "Version 1.2.3"
@@ -295,9 +295,9 @@ msgid ""
 "any problems you encounter when you report an issue."
 msgstr ""
 "Per a ajudar en la resolució de problemes, podeu veure la informació de "
-"depuració. Proporcionar aquesta informació als desenvolupadors de "
-"l'aplicació pot ajudar a diagnosticar qualsevol problema que trobeu quan "
-"informeu d'un problema."
+"depuració. Proporcionar esta informació als desenvolupadors de l'aplicació "
+"pot ajudar a diagnosticar qualsevol problema que trobeu quan informeu d'un "
+"problema."
 
 #. Translators: title of the row that opens the debug information page
 #: src/adw-about-dialog.ui:407 src/adw-about-window.ui:405
@@ -641,7 +641,7 @@ msgid ""
 "Override settings for this application. They will be reset upon closing the "
 "inspector."
 msgstr ""
-"Sobreescriu els paràmetres d'aquesta aplicació. Es restabliran en tancar "
+"Sobreescriu els paràmetres d'esta aplicació. Es restabliran en tancar "
 "l'inspector."
 
 #. Translators: title of the system-supports-color-scheme switch row.
