@@ -541,7 +541,7 @@ adw_spring_animation_init (AdwSpringAnimation *self)
  * The animation will animate @target from @from to @to with the dynamics of a
  * spring described by @spring_params.
  *
- * Returns: (transfer none): the newly created animation
+ * Returns: (transfer full): the newly created animation
  */
 AdwAnimation *
 adw_spring_animation_new (GtkWidget         *widget,

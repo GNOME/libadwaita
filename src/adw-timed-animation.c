@@ -328,7 +328,7 @@ adw_timed_animation_init (AdwTimedAnimation *self)
  * Creates a new `AdwTimedAnimation` on @widget to animate @target from @from
  * to @to.
  *
- * Returns: (transfer none): the newly created animation
+ * Returns: (transfer full): the newly created animation
  */
 AdwAnimation *
 adw_timed_animation_new (GtkWidget          *widget,
