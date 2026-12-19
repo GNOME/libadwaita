@@ -68,6 +68,16 @@ toast {
   }
 }
 
+/********************
+ * GtkMediaControls *
+ ********************/
+
+controls {
+  > box > box {
+    border-spacing: 12px;
+  }
+}
+
 /**************
  * GtkVideo *
  **************/
