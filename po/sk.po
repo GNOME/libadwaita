@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: libadwaita libadwaita-1-0\n"
+"Project-Id-Version: libadwaita main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/libadwaita/issues\n"
-"POT-Creation-Date: 2026-10-20 10:52+0000\n"
-"PO-Revision-Date: 2026-04-23 22:19+0200\n"
+"POT-Creation-Date: 2026-12-01 14:03+0000\n"
+"PO-Revision-Date: 2026-12-26 16:32+0100\n"
 "Last-Translator: Dušan Kazik <prescott66@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
 "Language: sk\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 1 : (n>=2 && n<=4) ? 2 : 0;\n"
-"X-Generator: Poedit 3.3.1\n"
+"X-Generator: Poedit 3.9\n"
 
 #. Translators: license name, shown in the legal section in about dialog
 #: src/adw-about-dialog.c:219 src/adw-about-window.c:210
@@ -54,7 +54,7 @@ msgstr "Licencia BSD 2-Clause"
 #. Translators: license name, shown in the legal section in about dialog
 #: src/adw-about-dialog.c:229 src/adw-about-window.c:220
 msgid "The MIT License (MIT)"
-msgstr "Licencia MIT (MIT)"
+msgstr "Licencia MIT"
 
 #. Translators: license name, shown in the legal section in about dialog
 #: src/adw-about-dialog.c:231 src/adw-about-window.c:222
@@ -116,7 +116,7 @@ msgstr "Licencia Apache, verzia 2.0"
 #. Translators: license name, shown in the legal section in about dialog
 #: src/adw-about-dialog.c:249 src/adw-about-window.c:240
 msgid "Mozilla Public License 2.0"
-msgstr "Licencia Mozilla Public License 2.0"
+msgstr "Mozilla Public License 2.0"
 
 #. Translators: license name, shown in the legal section in about dialog
 #: src/adw-about-dialog.c:251 src/adw-about-window.c:242
@@ -314,11 +314,7 @@ msgid ""
 "To assist in troubleshooting, you can view your debugging information. "
 "Providing this information to the application developers can help diagnose "
 "any problems you encounter when you report an issue."
-msgstr ""
-"Pre pomoc pri riešení problémov môžete zobraziť vaše ladiace informácie. "
-"Poskytnutím týchto informácií počas nahlasovania problému môžete vývojárom "
-"tejto aplikácie pomôcť diagnostikovať akékoľvek problémy, na ktoré ste "
-"narazili."
+msgstr "Pri riešení problémov si môžete pozrieť ladiace informácie. Ak ich priložíte k hláseniu o probléme, pomôžete vývojárom aplikácie zistiť jeho príčinu."
 
 #. Translators: title of the row that opens the debug information page
 #: src/adw-about-dialog.ui:407 src/adw-about-window.ui:405
@@ -813,7 +809,7 @@ msgstr "Hľadať skratky"
 
 #. Translators: shown in shortcuts dialog, when an action is listed, but
 #. doesn't actually have a shortcut
-#: src/adw-shortcut-row.c:259
+#: src/adw-shortcut-row.c:289
 msgid "No Shortcut"
 msgstr "Žiadna skratka"
 
